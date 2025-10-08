@@ -1,0 +1,22 @@
+[build]
+  # Frontend build çıktısının dizini
+  # React kullanıyorsan -> "build"
+  # Vite kullanıyorsan -> "dist"
+  publish = "build"
+  functions = "netlify/functions"
+
+[dev]
+  port = 3000
+  functionsPort = 3998
+  autoLaunch = false
+
+[functions]
+  directory = "netlify/functions"
+  node_bundler = "esbuild"
+
+# Tek sayfa uygulama yönlendirmesi
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
+
