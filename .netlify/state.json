@@ -1,0 +1,20 @@
+{
+	"geolocation": {
+		"data": {
+			"city": "Izmir",
+			"country": {
+				"code": "TR",
+				"name": "Türkiye"
+			},
+			"subdivision": {
+				"code": "35",
+				"name": "İzmir Province"
+			},
+			"timezone": "Europe/Istanbul",
+			"latitude": 38.4123,
+			"longitude": 27.1424,
+			"postalCode": "35240"
+		},
+		"timestamp": 1759862053338
+	}
+}
