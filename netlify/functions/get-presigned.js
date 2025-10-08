@@ -4,6 +4,8 @@ const AWS = require('aws-sdk');
 const region = process.env.AWS_REGION;
 const bucket = process.env.S3_BUCKET;
 
+console.log('DEBUG ENV:', { AWS_REGION: region, S3_BUCKET: bucket });
+
 if (!region || !bucket) {
   console.error('Missing required environment variables for get-presigned:', {
     AWS_REGION: !!region,
