@@ -69,3 +69,4 @@ exports.handler = async function(event) {
 function isValidEmail(v){
   return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v);
 }
+
